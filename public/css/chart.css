@@ -1,0 +1,56 @@
+    h1 {
+        margin-bottom: 24px;
+        font-size: 26px;
+    }
+
+    .grid {
+        display: flex;
+        grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+        gap: 20px;
+        margin-bottom: 28px;
+    }
+
+    .card {
+        background: #0D1C42;
+        border: 1px solid #334155;
+        border-radius: 12px;
+        padding: 18px;
+    }
+
+    .card h2 {
+        font-size: 17px;
+        margin-top: 0;
+        margin-bottom: 14px;
+        color: #FCF1D0;
+    }
+
+    canvas {
+        height: 13rem;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background: #0D1C42;
+        border-radius: 12px;
+        overflow: hidden;
+        border-color: #FCF1D0;
+        color: #FCF1D0;
+    }
+
+    th,
+    td {
+        padding: 12px 14px;
+        border-bottom: 1px solid #FCF1D0;
+        text-align: left;
+        font-size: 14px;
+    }
+
+    th {
+        background: #0D1C42;
+        color: #FCF1D0;
+    }
+
+    tr {
+        background-color: #22396F;
+    }

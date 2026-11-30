@@ -35,4 +35,10 @@ return [
         ],
     ],
 
+
+    //Gemini_api_key
+    'gemini' => [
+        'api_key' => env('GEMINI_API_KEY'),
+    ],
+
 ];

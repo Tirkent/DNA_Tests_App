@@ -15,4 +15,17 @@ class Topic extends Model
         'text_file'
 
     ];
+
+    public function questions()
+    {
+        return $this->hasMany(Question::class);
+    }
+    public function users()
+    {
+        return $this->belongsToMany(User::class);
+    }
+    public function flashcards()
+    {
+        return $this->belongsToMany(FlashCard::class);
+    }
 }

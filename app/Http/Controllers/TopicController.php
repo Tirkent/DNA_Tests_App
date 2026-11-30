@@ -12,11 +12,11 @@ class TopicController extends Controller
     {
         //setting constraints (requirements) for the parameters to be entered into the database for the "Topics" table
         $incomingFields = $request->validate([
-            'title'            => 'required|max:70',
+            'title'            => 'required|max:150',
             'number_questions' => 'required|numeric|min:1|max:99',
-            'description'      => 'nullable',
-            'image'            => 'required|image|mimes:jpeg,png,jpg,gif,svg,webp,jfif|max:1000',
-            'text_file'        => 'required|mimes:csv,txt,pdf,docx|max:2048'
+            'description'      => 'nullable|max:1000',
+            'image'            => 'image|mimes:jpeg,png,jpg,gif,svg,webp,jfif|max:1000',
+            'text_file'        => 'mimes:csv,txt,pdf,docx|max:2048'
         ]);
 
         //Check if the image has been uploaded
@@ -35,9 +35,12 @@ class TopicController extends Controller
             $filePath = $request->file('text_file')->storeAs('uploads/files', $fileName, 'public');
             //Creates a URL to the text file for DB
             $incomingFields['text_file'] = '/storage/' . $filePath;
+        } else {
+            $incomingFields['text_file'] = null;
         }
 
         $topic = Topic::create($incomingFields);
-        dd('Записът е успешен! Ето създадения обект:', $topic);
+        //dd('Записът е успешен! Ето създадения обект:', $topic);
+        return redirect("/topics");
     }
 }

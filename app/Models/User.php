@@ -21,6 +21,8 @@ class User extends Authenticatable
         'name',
         'username',
         'email',
+        'is_admin',
+        'user_image',
         'password',
     ];
 
@@ -33,7 +35,10 @@ class User extends Authenticatable
         'password',
         'remember_token',
     ];
-
+    public function topics()
+    {
+        return $this->belongsToMany(Topic::class);
+    }
     /**
      * Get the attributes that should be cast.
      *
@@ -45,5 +50,9 @@ class User extends Authenticatable
             'email_verified_at' => 'datetime',
             'password' => 'hashed',
         ];
+    }
+    public function isAdmin(): bool
+    {
+        return (int) $this->is_admin === 1;
     }
 }

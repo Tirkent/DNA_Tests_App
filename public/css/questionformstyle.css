@@ -1,0 +1,201 @@
+* {
+    font-family: "Baloo 2", cursive;
+}
+
+.form {
+    border-radius: 5px;
+    background: linear-gradient(to right, #010736, #0D1C42);
+    padding: 20px;
+    width: 70rem;
+    margin-top: 2rem;
+    color: #FCF1D0;
+    display: grid;
+    align-items: center;
+    font-family: "Baloo 2", cursive;
+}
+
+.form1 {
+    border-radius: 5px;
+    background: linear-gradient(to right, #010736, #0D1C42);
+    padding: 20px;
+    width: 70rem;
+    justify-content: center;
+    color: #FCF1D0;
+    display: grid;
+    align-items: center;
+}
+
+.form2 {
+    border-radius: 5px;
+    background: linear-gradient(to right, #010736, #0D1C42);
+    padding: 20px;
+    width: 30rem;
+    justify-content: center;
+    color: #FCF1D0;
+    display: grid;
+    align-items: center;
+}
+
+
+.predictcard {
+    display: flex;
+    justify-content: baseline;
+    border-radius: 5px;
+    background: linear-gradient(to right, #010736, #0D1C42);
+    padding: 20px;
+    width: 60rem;
+}
+
+.container {
+    display: flex;
+    justify-content: baseline;
+}
+
+h1 {
+    font-family: "Baloo 2", cursive;
+    justify-content: center;
+    display: flex;
+}
+
+.main {
+    background-color: rgba(0, 128, 0, 0);
+}
+
+.delete_checkbox {
+    display: flex;
+    justify-content: first baseline;
+}
+
+.number {
+    display: flex;
+    justify-content: first baseline;
+    width: 7rem;
+}
+
+.number label {
+    margin: 15% 15%;
+}
+
+label {
+    display: block;
+}
+
+
+input[type=text],
+input[type=email],
+input[type=password],
+input[type=radio] input,
+select {
+    padding: 12px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.radio {
+    display: flex;
+    justify-content: space-around;
+}
+
+input[type=text],
+input[type=password],
+input[type=email] {
+    width: 100%;
+    background-color: #22396F;
+    font-family: "Baloo 2", cursive;
+
+}
+
+input[type=submit] {
+    width: 100%;
+    background-color: #22396F;
+    color: #FCF1D0;
+    padding: 14px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    background-color: #FCF1D0;
+    color: #22396F;
+}
+
+button[type=submit] {
+    width: 100%;
+    background-color: #22396F;
+    color: #FCF1D0;
+    padding: 14px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: "Baloo 2", cursive;
+}
+
+button,
+a {
+    font-family: "Baloo 2", cursive;
+    color: #FCF1D0;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #FCF1D0;
+    color: #22396F;
+}
+
+button[type=submit]:hover {
+    background-color: #FCF1D0;
+    color: #22396F;
+}
+
+
+.profile-status-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 250px;
+    /* Задайте височина според нуждите на диаграмата */
+    margin: 20px 0;
+}
+
+/* Профилна снимка - става кръгла и застава абсолютно в центъра */
+#imageprofill {
+    position: absolute;
+    width: 12rem;
+    /* Леко намаляваме размера, за да пасва идеално в дупката */
+    height: 12rem;
+    border-radius: 50%;
+    object-fit: cover;
+    z-index: 0;
+
+    /* Изместваме го леко нагоре и наляво, за да компенсираме заглавието и вътрешния отстъп на canvas-а */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -41.5%);
+    /* Променете -55% ако искате още малко нагоре/надолу */
+}
+
+#imageprofill1 {
+    z-index: 3;
+}
+
+/* Контейнер на диаграмата */
+#canva {
+    position: relative;
+    width: 18rem;
+    height: 18rem;
+    z-index: 1;
+}
+
+textarea {
+    width: 100%;
+    border-radius: 4px;
+    background-color: #22396F;
+}

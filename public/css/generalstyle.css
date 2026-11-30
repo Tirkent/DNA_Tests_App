@@ -5,13 +5,14 @@
 body {
     font-family: "Baloo 2", cursive;
     font-size: 16px;
-    color: #ffffff;
+    color: #FCF1D0;
     text-rendering: optimizeLegibility;
     font-weight: initial;
     display: flex;
     flex-direction: column;
-    background-image: linear-gradient(rgba(25, 25, 112, 0.7), rgba(25, 25, 112, 0.7)), url(https://wallpapercat.com/w/full/4/d/e/1323723-3840x2160-desktop-4k-biology-wallpaper.jpg);
-
+    background-color: #22396F;
+    font-family: "Baloo 2", cursive;
+    /* background-image: linear-gradient(rgba(25, 25, 112, 0.7), rgba(25, 25, 112, 0.7)), url(https://wallpapercat.com/w/full/4/d/e/1323723-3840x2160-desktop-4k-biology-wallpaper.jpg);*/
 }
 
 main {
@@ -19,25 +20,70 @@ main {
     place-items: center;
 }
 
+
 nav {
-    color: #ffffff;
-    background: linear-gradient(to right, #2F4F4F, #191970);
+    color: #FCF1D0;
+    background: linear-gradient(to right, #010736, #0D1C42);
     font-family: "Baloo 2", cursive;
 }
 
-.nav-item->.nav-link {
-    color: #ffffff;
+.dropdown-item {
+    color: #FCF1D0;
+}
 
+.nav-link {
+    color: #FCF1D0;
+    display: flex;
+    justify-content: space-around;
+    align-content: space-between;
+}
+
+.nav-link div,
+.nav-link a {
+    margin-right: 10%;
+}
+
+.logout-icon {
+    color: #FCF1D0;
 }
 
 
+.logout-icon:hover {
+    color: #22396F;
+
+}
+
+.logout .fa-right-from-bracket {
+    color: #FCF1D0;
+    transition: color 0.2s ease;
+}
+
+.logout:hover .fa-right-from-bracket {
+    color: #22396F;
+    /* цветът при hover върху бутона */
+}
+
+.dropdown-menu {
+    background: linear-gradient(to right, #010736, #0D1C42);
+}
+
+button {
+    background-color: #fcf1d000;
+    border-radius: 5px;
+    font-family: "Baloo 2", cursive;
+
+}
+
+.img_button:hover {
+    background-color: #FCF1D0;
+}
 
 .dark {
     background: #110f16;
 }
 
 .light {
-    background: #f3f5f7;
+    background: #FCF1D0;
 }
 
 a,
@@ -63,14 +109,14 @@ a:hover {
     margin: 0 0 2rem 0;
     overflow: hidden;
     position: relative;
-    color: #ffffff;
+    color: #FCF1D0;
 
     &.dark {
         background-color: #18151f;
     }
 
     &.light {
-        background-color: #e1e5ea;
+        background-color: #FCF1D0;
     }
 
     .t-dark {
@@ -82,10 +128,12 @@ a:hover {
     }
 
     h1,
+    p,
     .h1 {
         margin-bottom: 0.5rem;
         font-weight: 500;
         line-height: 1.2;
+        font-family: "Baloo 2", cursive;
     }
 
     .small {
@@ -171,6 +219,14 @@ a:hover {
     }
 }
 
+.homecontainer {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 70%;
+}
+
 @media screen and (min-width: 769px) {
     .postcard {
         flex-wrap: inherit;
@@ -251,7 +307,7 @@ a:hover {
 
     .postcard.light {
         .postcard__text:before {
-            background: #e1e5ea;
+            background: #FCF1D0;
         }
     }
 }
