@@ -22,10 +22,6 @@
                     <input id="role_student" name="role_type" type="radio" value="0" checked>
                     <label for="role_student">Ученик</label>
                 </div>
-                <div style="display: flex">
-                    <input id="role_admin" name="role_type" type="radio">
-                    <label for="role_admin" value="1">Администратор</label>
-                </div>
             </div>
             <button type="submit">Регистрирай се</button>
         </div>
